@@ -40,8 +40,7 @@ https://skyai-squad.onrender.com/
 - **Shivaji Chaudhary**
 - **Vipul Kumar**
 - **Hitesh Shrivastava**
-
-> Team roles and individual responsibilities are documented in the project presentation.
+  
 
 ## Objective
 
