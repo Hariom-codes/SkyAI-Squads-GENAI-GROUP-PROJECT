@@ -20,11 +20,6 @@ https://skyai-squads.netlify.app/
 **Live Backend:**
 https://skyai-squad.onrender.com/
 
-### GitHub Repository
-
-**GitHub Repository:**
-[https://github.com/Hariom-codes/SkyAI-Squads](https://github.com/Hariom-codes/SkyAI-Squads-GENAI-GROUP-PROJECT)
-
 ---
 
 ## Team Name
