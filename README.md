@@ -1,5 +1,32 @@
 # TATA GROUP : AI Legal Document Intelligence System
 
+## Project Overview
+
+Tata Legal AI is an AI-powered Legal Document Intelligence System designed to simplify the analysis of complex legal documents.
+
+The system allows users to upload legal PDF documents and uses Artificial Intelligence, OCR, document parsing, clause extraction, Retrieval-Augmented Generation (RAG), vector databases, and Large Language Models (LLMs) to analyze the document and identify important legal information and potential risks.
+
+The solution also includes a human approval workflow, allowing AI-generated results to be reviewed before a final decision is made.
+
+## Live Project
+
+### Frontend
+
+**Live Frontend:**
+https://skyai-squads.netlify.app/
+
+### Backend API
+
+**Live Backend:**
+https://skyai-squad.onrender.com/
+
+### GitHub Repository
+
+**GitHub Repository:**
+[https://github.com/Hariom-codes/SkyAI-Squads](https://github.com/Hariom-codes/SkyAI-Squads-GENAI-GROUP-PROJECT)
+
+---
+
 ## Team Name
 
 **SkyAI-Squads**
@@ -20,14 +47,6 @@
 - **Hitesh Shrivastava**
 
 > Team roles and individual responsibilities are documented in the project presentation.
-
-## Project Overview
-
-Tata Legal AI is an AI-powered Legal Document Intelligence System designed to simplify the analysis of complex legal documents.
-
-The system allows users to upload legal PDF documents and uses Artificial Intelligence, OCR, document parsing, clause extraction, Retrieval-Augmented Generation (RAG), vector databases, and Large Language Models (LLMs) to analyze the document and identify important legal information and potential risks.
-
-The solution also includes a human approval workflow, allowing AI-generated results to be reviewed before a final decision is made.
 
 ## Objective
 
@@ -99,25 +118,6 @@ Users can upload a legal PDF and obtain structured AI-assisted insights from the
 * FastAPI backend
 * REST API integration
 
-## Live Project
-
-### Frontend
-
-**Live Frontend:**
-https://skyai-squads.netlify.app/
-
-### Backend API
-
-**Live Backend:**
-https://skyai-squad.onrender.com/
-
-### GitHub Repository
-
-**GitHub Repository:**
-[https://github.com/Hariom-codes/SkyAI-Squads](https://github.com/Hariom-codes/SkyAI-Squads-GENAI-GROUP-PROJECT)
-
-
----
 
 ## Team Contributions
 
